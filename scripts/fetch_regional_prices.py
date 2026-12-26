@@ -332,24 +332,57 @@ def compute_grid(country, points):
     return cells
 
 
+def load_previous(path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
 def main():
     lookup = load_region_names()
+    prev_regions = load_previous(OUT_PATH).get("regions", {})
+    prev_cells = load_previous(HEATMAP_OUT_PATH).get("cells", {})
+    stale = []
 
-    fr, fr_unmatched, fr_points = fetch_france(lookup["FR"])
-    print(f"FR: {len(fr)}/96 Departements befuellt, unmatched: {fr_unmatched}")
+    def run(country, fn):
+        """Fehlt eine Quelle (z. B. ES-API 503), alte Werte behalten statt den ganzen Lauf abzubrechen."""
+        try:
+            return fn()
+        except Exception as e:
+            print(f"{country}: FEHLER {e!r} – behalte vorherige Daten")
+            stale.append(country)
+            return None
 
-    es, es_unmatched, es_points = fetch_spain(lookup["ES"])
-    print(f"ES: {len(es)}/52 Provinzen befuellt, unmatched: {es_unmatched}")
+    r = run("FR", lambda: fetch_france(lookup["FR"]))
+    fr, fr_points = (r[0], r[2]) if r else ({}, None)
+    if r:
+        print(f"FR: {len(fr)}/96 Departements befuellt, unmatched: {r[1]}")
 
-    it_raw, it_points = fetch_italy()
-    it, it_unmatched = match_italy(it_raw, lookup["IT"])
-    print(f"IT: {len(it)}/107 Provinzen befuellt, unmatched: {it_unmatched}")
+    r = run("ES", lambda: fetch_spain(lookup["ES"]))
+    es, es_points = (r[0], r[2]) if r else ({}, None)
+    if r:
+        print(f"ES: {len(es)}/52 Provinzen befuellt, unmatched: {r[1]}")
 
+    r = run("IT", fetch_italy)
+    it, it_points = {}, None
+    if r:
+        it_points = r[1]
+        it, it_unmatched = match_italy(r[0], lookup["IT"])
+        print(f"IT: {len(it)}/107 Provinzen befuellt, unmatched: {it_unmatched}")
+
+    if len(stale) == 3:
+        raise SystemExit("Alle Regionalquellen fehlgeschlagen")
+
+    for c in stale:
+        for k, v in prev_regions.items():
+            if k.startswith(c):
+                {"FR": fr, "ES": es, "IT": it}[c][k] = v
     regions = {**fr, **es, **it}
 
     print("Berechne 10-km-Grid fuer Feinauflösung ...")
     raw_points = {"FR": fr_points, "ES": es_points, "IT": it_points}
-    grid = {c: compute_grid(c, pts) for c, pts in raw_points.items()}
+    grid = {c: compute_grid(c, pts) for c, pts in raw_points.items() if pts is not None}
     for c, cells in grid.items():
         print(f"{c}: {len(cells)} Gitterzellen aus {len(raw_points[c])} Tankstellen")
 
@@ -363,6 +396,9 @@ def main():
             for c, cells in grid.items()
         },
     }
+    for c in stale:
+        if c in prev_cells:
+            heatmap_out["cells"][c] = prev_cells[c]
     HEATMAP_OUT_PATH.write_text(json.dumps(heatmap_out, ensure_ascii=False), encoding="utf-8")
     print(f"Wrote {HEATMAP_OUT_PATH}")
 
@@ -378,6 +414,7 @@ def main():
             "IT": "https://www.mimit.gov.it (Benzina/Super95, kein separates E10-Label)",
         },
         "regions": regions,
+        "stale": stale,
     }
     OUT_PATH.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Wrote {OUT_PATH}")
