@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:29:26.199302+00:00",
+  "generated_at": "2026-12-31T16:13:19.799431+00:00",
   "sources": {
     "FR": "https://data.economie.gouv.fr (prix-carburants, E10-Direktwert)",
     "ES": "https://sedeaplicaciones.minetur.gob.es (Gasolina 95 E5, E10 in ES kaum gelabelt)",
@@ -9,673 +9,673 @@
     "FRC21": {
       "name": "Doubs",
       "country": "FR",
-      "price_eur_per_l": 1.9073,
-      "n_stations": 73,
-      "fuel_used": "E10"
-    },
-    "FRL03": {
-      "name": "Alpes-Maritimes",
-      "country": "FR",
-      "price_eur_per_l": 1.9498,
-      "n_stations": 124,
-      "fuel_used": "E10"
-    },
-    "FRH04": {
-      "name": "Morbihan",
-      "country": "FR",
-      "price_eur_per_l": 1.8484,
-      "n_stations": 112,
-      "fuel_used": "E10"
-    },
-    "FR105": {
-      "name": "Hauts-de-Seine",
-      "country": "FR",
-      "price_eur_per_l": 1.9423,
-      "n_stations": 57,
-      "fuel_used": "E10"
-    },
-    "FRD21": {
-      "name": "Eure",
-      "country": "FR",
-      "price_eur_per_l": 1.8688,
-      "n_stations": 80,
-      "fuel_used": "E10"
-    },
-    "FRE23": {
-      "name": "Somme",
-      "country": "FR",
-      "price_eur_per_l": 1.8737,
-      "n_stations": 88,
-      "fuel_used": "E10"
-    },
-    "FRI12": {
-      "name": "Gironde",
-      "country": "FR",
-      "price_eur_per_l": 1.8728,
-      "n_stations": 188,
-      "fuel_used": "E10"
-    },
-    "FRC14": {
-      "name": "Yonne",
-      "country": "FR",
-      "price_eur_per_l": 1.9289,
-      "n_stations": 60,
-      "fuel_used": "E10"
-    },
-    "FRC12": {
-      "name": "Nièvre",
-      "country": "FR",
-      "price_eur_per_l": 1.9058,
-      "n_stations": 37,
-      "fuel_used": "E10"
-    },
-    "FRJ22": {
-      "name": "Aveyron",
-      "country": "FR",
-      "price_eur_per_l": 1.92,
-      "n_stations": 54,
+      "price_eur_per_l": 1.9046,
+      "n_stations": 74,
       "fuel_used": "E10"
     },
     "FRJ13": {
       "name": "Hérault",
       "country": "FR",
-      "price_eur_per_l": 1.9287,
+      "price_eur_per_l": 1.9328,
       "n_stations": 143,
       "fuel_used": "E10"
     },
-    "FR106": {
-      "name": "Seine-Saint-Denis",
+    "FRC14": {
+      "name": "Yonne",
       "country": "FR",
-      "price_eur_per_l": 1.9283,
-      "n_stations": 75,
+      "price_eur_per_l": 1.9317,
+      "n_stations": 60,
+      "fuel_used": "E10"
+    },
+    "FRL03": {
+      "name": "Alpes-Maritimes",
+      "country": "FR",
+      "price_eur_per_l": 1.9586,
+      "n_stations": 125,
+      "fuel_used": "E10"
+    },
+    "FRE23": {
+      "name": "Somme",
+      "country": "FR",
+      "price_eur_per_l": 1.8766,
+      "n_stations": 85,
+      "fuel_used": "E10"
+    },
+    "FRI12": {
+      "name": "Gironde",
+      "country": "FR",
+      "price_eur_per_l": 1.8794,
+      "n_stations": 186,
+      "fuel_used": "E10"
+    },
+    "FRD21": {
+      "name": "Eure",
+      "country": "FR",
+      "price_eur_per_l": 1.8754,
+      "n_stations": 83,
+      "fuel_used": "E10"
+    },
+    "FRC12": {
+      "name": "Nièvre",
+      "country": "FR",
+      "price_eur_per_l": 1.9107,
+      "n_stations": 38,
       "fuel_used": "E10"
     },
     "FRI13": {
       "name": "Landes",
       "country": "FR",
-      "price_eur_per_l": 1.8863,
-      "n_stations": 81,
+      "price_eur_per_l": 1.8961,
+      "n_stations": 82,
+      "fuel_used": "E10"
+    },
+    "FR105": {
+      "name": "Hauts-de-Seine",
+      "country": "FR",
+      "price_eur_per_l": 1.9409,
+      "n_stations": 59,
+      "fuel_used": "E10"
+    },
+    "FRJ22": {
+      "name": "Aveyron",
+      "country": "FR",
+      "price_eur_per_l": 1.9276,
+      "n_stations": 54,
+      "fuel_used": "E10"
+    },
+    "FR106": {
+      "name": "Seine-Saint-Denis",
+      "country": "FR",
+      "price_eur_per_l": 1.9279,
+      "n_stations": 78,
+      "fuel_used": "E10"
+    },
+    "FRH04": {
+      "name": "Morbihan",
+      "country": "FR",
+      "price_eur_per_l": 1.8573,
+      "n_stations": 113,
       "fuel_used": "E10"
     },
     "FRL02": {
       "name": "Hautes-Alpes",
       "country": "FR",
-      "price_eur_per_l": 1.9176,
-      "n_stations": 32,
+      "price_eur_per_l": 1.9335,
+      "n_stations": 33,
       "fuel_used": "E10"
     },
     "FRK24": {
       "name": "Isère",
       "country": "FR",
-      "price_eur_per_l": 1.9388,
+      "price_eur_per_l": 1.9442,
       "n_stations": 157,
       "fuel_used": "E10"
     },
     "FRL05": {
       "name": "Var",
       "country": "FR",
-      "price_eur_per_l": 1.9249,
+      "price_eur_per_l": 1.9304,
       "n_stations": 153,
       "fuel_used": "E10"
     },
     "FR102": {
       "name": "Seine-et-Marne",
       "country": "FR",
-      "price_eur_per_l": 1.8942,
-      "n_stations": 149,
+      "price_eur_per_l": 1.8954,
+      "n_stations": 158,
       "fuel_used": "E10"
     },
     "FRK25": {
       "name": "Loire",
       "country": "FR",
-      "price_eur_per_l": 1.9491,
-      "n_stations": 98,
+      "price_eur_per_l": 1.9469,
+      "n_stations": 96,
       "fuel_used": "E10"
     },
     "FRE11": {
       "name": "Nord",
       "country": "FR",
-      "price_eur_per_l": 1.8698,
-      "n_stations": 211,
+      "price_eur_per_l": 1.8746,
+      "n_stations": 200,
       "fuel_used": "E10"
     },
     "FRE22": {
       "name": "Oise",
       "country": "FR",
-      "price_eur_per_l": 1.8753,
-      "n_stations": 98,
+      "price_eur_per_l": 1.8782,
+      "n_stations": 101,
       "fuel_used": "E10"
     },
     "FRK22": {
       "name": "Ardèche",
       "country": "FR",
-      "price_eur_per_l": 1.9127,
+      "price_eur_per_l": 1.9225,
       "n_stations": 52,
       "fuel_used": "E10"
     },
     "FRL01": {
       "name": "Alpes-de-Haute-Provence",
       "country": "FR",
-      "price_eur_per_l": 1.937,
-      "n_stations": 42,
-      "fuel_used": "E10"
-    },
-    "FRK28": {
-      "name": "Haute-Savoie",
-      "country": "FR",
-      "price_eur_per_l": 1.9569,
-      "n_stations": 88,
+      "price_eur_per_l": 1.9467,
+      "n_stations": 43,
       "fuel_used": "E10"
     },
     "FRJ23": {
       "name": "Haute-Garonne",
       "country": "FR",
-      "price_eur_per_l": 1.9189,
-      "n_stations": 171,
+      "price_eur_per_l": 1.9291,
+      "n_stations": 172,
       "fuel_used": "E10"
     },
-    "FRI21": {
-      "name": "Corrèze",
+    "FRK28": {
+      "name": "Haute-Savoie",
       "country": "FR",
-      "price_eur_per_l": 1.8788,
-      "n_stations": 47,
-      "fuel_used": "E10"
-    },
-    "FRC11": {
-      "name": "Côte-d’Or",
-      "country": "FR",
-      "price_eur_per_l": 1.9461,
-      "n_stations": 90,
-      "fuel_used": "E10"
-    },
-    "FRI11": {
-      "name": "Dordogne",
-      "country": "FR",
-      "price_eur_per_l": 1.8651,
-      "n_stations": 70,
+      "price_eur_per_l": 1.96,
+      "n_stations": 93,
       "fuel_used": "E10"
     },
     "FRJ28": {
       "name": "Tarn-et-Garonne",
       "country": "FR",
-      "price_eur_per_l": 1.9282,
-      "n_stations": 52,
+      "price_eur_per_l": 1.934,
+      "n_stations": 53,
+      "fuel_used": "E10"
+    },
+    "FRC11": {
+      "name": "Côte-d’Or",
+      "country": "FR",
+      "price_eur_per_l": 1.9549,
+      "n_stations": 92,
+      "fuel_used": "E10"
+    },
+    "FRI21": {
+      "name": "Corrèze",
+      "country": "FR",
+      "price_eur_per_l": 1.8868,
+      "n_stations": 48,
+      "fuel_used": "E10"
+    },
+    "FRI11": {
+      "name": "Dordogne",
+      "country": "FR",
+      "price_eur_per_l": 1.8785,
+      "n_stations": 68,
       "fuel_used": "E10"
     },
     "FRE12": {
       "name": "Pas-de-Calais",
       "country": "FR",
-      "price_eur_per_l": 1.8675,
-      "n_stations": 189,
+      "price_eur_per_l": 1.871,
+      "n_stations": 178,
       "fuel_used": "E10"
     },
     "FR107": {
       "name": "Val-de-Marne",
       "country": "FR",
-      "price_eur_per_l": 1.9385,
-      "n_stations": 69,
+      "price_eur_per_l": 1.937,
+      "n_stations": 71,
       "fuel_used": "E10"
     },
     "FRL04": {
       "name": "Bouches-du-Rhône",
       "country": "FR",
-      "price_eur_per_l": 1.9267,
-      "n_stations": 236,
+      "price_eur_per_l": 1.9331,
+      "n_stations": 242,
       "fuel_used": "E10"
     },
     "FRD11": {
       "name": "Calvados",
       "country": "FR",
-      "price_eur_per_l": 1.8765,
-      "n_stations": 91,
+      "price_eur_per_l": 1.8859,
+      "n_stations": 96,
       "fuel_used": "E10"
     },
     "FRC22": {
       "name": "Jura",
       "country": "FR",
-      "price_eur_per_l": 1.9266,
-      "n_stations": 50,
+      "price_eur_per_l": 1.9362,
+      "n_stations": 51,
       "fuel_used": "E10"
     },
     "FR101": {
       "name": "Paris",
       "country": "FR",
-      "price_eur_per_l": 1.9841,
-      "n_stations": 36,
+      "price_eur_per_l": 1.9866,
+      "n_stations": 38,
       "fuel_used": "E10"
     },
     "FRK11": {
       "name": "Allier",
       "country": "FR",
-      "price_eur_per_l": 1.9303,
+      "price_eur_per_l": 1.9308,
       "n_stations": 62,
       "fuel_used": "E10"
     },
     "FRI15": {
       "name": "Pyrénées-Atlantiques",
       "country": "FR",
-      "price_eur_per_l": 1.8674,
-      "n_stations": 90,
+      "price_eur_per_l": 1.878,
+      "n_stations": 87,
+      "fuel_used": "E10"
+    },
+    "FRH02": {
+      "name": "Finistère",
+      "country": "FR",
+      "price_eur_per_l": 1.8541,
+      "n_stations": 109,
       "fuel_used": "E10"
     },
     "FRI34": {
       "name": "Vienne",
       "country": "FR",
-      "price_eur_per_l": 1.8769,
+      "price_eur_per_l": 1.885,
       "n_stations": 58,
       "fuel_used": "E10"
     },
     "FRB01": {
       "name": "Cher",
       "country": "FR",
-      "price_eur_per_l": 1.8903,
-      "n_stations": 46,
+      "price_eur_per_l": 1.9013,
+      "n_stations": 45,
       "fuel_used": "E10"
     },
     "FR103": {
       "name": "Yvelines",
       "country": "FR",
-      "price_eur_per_l": 1.9015,
-      "n_stations": 121,
-      "fuel_used": "E10"
-    },
-    "FRH02": {
-      "name": "Finistère",
-      "country": "FR",
-      "price_eur_per_l": 1.8445,
-      "n_stations": 108,
+      "price_eur_per_l": 1.9021,
+      "n_stations": 128,
       "fuel_used": "E10"
     },
     "FRI23": {
       "name": "Haute-Vienne",
       "country": "FR",
-      "price_eur_per_l": 1.8977,
-      "n_stations": 64,
+      "price_eur_per_l": 1.9009,
+      "n_stations": 67,
       "fuel_used": "E10"
     },
     "FRI33": {
       "name": "Deux-Sèvres",
       "country": "FR",
-      "price_eur_per_l": 1.8634,
+      "price_eur_per_l": 1.873,
       "n_stations": 49,
-      "fuel_used": "E10"
-    },
-    "FRK26": {
-      "name": "Rhône",
-      "country": "FR",
-      "price_eur_per_l": 1.9447,
-      "n_stations": 175,
-      "fuel_used": "E10"
-    },
-    "FR104": {
-      "name": "Essonne",
-      "country": "FR",
-      "price_eur_per_l": 1.8968,
-      "n_stations": 107,
-      "fuel_used": "E10"
-    },
-    "FRK13": {
-      "name": "Haute-Loire",
-      "country": "FR",
-      "price_eur_per_l": 1.9255,
-      "n_stations": 34,
       "fuel_used": "E10"
     },
     "FRF34": {
       "name": "Vosges",
       "country": "FR",
-      "price_eur_per_l": 1.8969,
-      "n_stations": 65,
+      "price_eur_per_l": 1.8986,
+      "n_stations": 69,
+      "fuel_used": "E10"
+    },
+    "FR104": {
+      "name": "Essonne",
+      "country": "FR",
+      "price_eur_per_l": 1.8947,
+      "n_stations": 116,
+      "fuel_used": "E10"
+    },
+    "FRK26": {
+      "name": "Rhône",
+      "country": "FR",
+      "price_eur_per_l": 1.9462,
+      "n_stations": 174,
+      "fuel_used": "E10"
+    },
+    "FRK13": {
+      "name": "Haute-Loire",
+      "country": "FR",
+      "price_eur_per_l": 1.9336,
+      "n_stations": 34,
       "fuel_used": "E10"
     },
     "FR108": {
       "name": "Val-d’Oise",
       "country": "FR",
-      "price_eur_per_l": 1.911,
-      "n_stations": 97,
+      "price_eur_per_l": 1.9169,
+      "n_stations": 98,
       "fuel_used": "E10"
     },
     "FRK23": {
       "name": "Drôme",
       "country": "FR",
-      "price_eur_per_l": 1.9339,
-      "n_stations": 94,
+      "price_eur_per_l": 1.9373,
+      "n_stations": 97,
       "fuel_used": "E10"
     },
     "FRJ15": {
       "name": "Pyrénées-Orientales",
       "country": "FR",
-      "price_eur_per_l": 1.9331,
+      "price_eur_per_l": 1.9402,
       "n_stations": 62,
       "fuel_used": "E10"
     },
     "FRK27": {
       "name": "Savoie",
       "country": "FR",
-      "price_eur_per_l": 1.9698,
+      "price_eur_per_l": 1.9759,
       "n_stations": 65,
       "fuel_used": "E10"
     },
     "FRF11": {
       "name": "Bas-Rhin",
       "country": "FR",
-      "price_eur_per_l": 1.8981,
+      "price_eur_per_l": 1.9006,
       "n_stations": 127,
       "fuel_used": "E10"
     },
     "FRM01": {
       "name": "Corse-du-Sud",
       "country": "FR",
-      "price_eur_per_l": 1.9872,
+      "price_eur_per_l": 1.9853,
       "n_stations": 59,
       "fuel_used": "SP95 (E10 an diesen Stationen nicht gemeldet)"
     },
     "FRK14": {
       "name": "Puy-de-Dôme",
       "country": "FR",
-      "price_eur_per_l": 1.9331,
-      "n_stations": 99,
+      "price_eur_per_l": 1.9405,
+      "n_stations": 102,
       "fuel_used": "E10"
     },
     "FRJ27": {
       "name": "Tarn",
       "country": "FR",
-      "price_eur_per_l": 1.9033,
-      "n_stations": 56,
+      "price_eur_per_l": 1.9161,
+      "n_stations": 55,
       "fuel_used": "E10"
     },
     "FRC13": {
       "name": "Saône-et-Loire",
       "country": "FR",
-      "price_eur_per_l": 1.9405,
-      "n_stations": 100,
+      "price_eur_per_l": 1.946,
+      "n_stations": 99,
       "fuel_used": "E10"
     },
     "FRF23": {
       "name": "Marne",
       "country": "FR",
-      "price_eur_per_l": 1.8794,
-      "n_stations": 72,
+      "price_eur_per_l": 1.8866,
+      "n_stations": 77,
       "fuel_used": "E10"
     },
     "FRJ12": {
       "name": "Gard",
       "country": "FR",
-      "price_eur_per_l": 1.9261,
+      "price_eur_per_l": 1.933,
       "n_stations": 105,
       "fuel_used": "E10"
     },
     "FRG03": {
       "name": "Mayenne",
       "country": "FR",
-      "price_eur_per_l": 1.8802,
+      "price_eur_per_l": 1.8852,
       "n_stations": 36,
       "fuel_used": "E10"
     },
     "FRF32": {
       "name": "Meuse",
       "country": "FR",
-      "price_eur_per_l": 1.8739,
-      "n_stations": 28,
+      "price_eur_per_l": 1.8783,
+      "n_stations": 29,
       "fuel_used": "E10"
     },
     "FRJ26": {
       "name": "Hautes-Pyrénées",
       "country": "FR",
-      "price_eur_per_l": 1.9049,
+      "price_eur_per_l": 1.9165,
       "n_stations": 41,
+      "fuel_used": "E10"
+    },
+    "FRD22": {
+      "name": "Seine-Maritime",
+      "country": "FR",
+      "price_eur_per_l": 1.8857,
+      "n_stations": 134,
       "fuel_used": "E10"
     },
     "FRG01": {
       "name": "Loire-Atlantique",
       "country": "FR",
-      "price_eur_per_l": 1.8398,
-      "n_stations": 135,
+      "price_eur_per_l": 1.8507,
+      "n_stations": 136,
       "fuel_used": "E10"
     },
     "FRI22": {
       "name": "Creuse",
       "country": "FR",
-      "price_eur_per_l": 1.9198,
+      "price_eur_per_l": 1.9282,
       "n_stations": 26,
       "fuel_used": "E10"
     },
     "FRJ25": {
       "name": "Lot",
       "country": "FR",
-      "price_eur_per_l": 1.9137,
-      "n_stations": 52,
-      "fuel_used": "E10"
-    },
-    "FRF33": {
-      "name": "Moselle",
-      "country": "FR",
-      "price_eur_per_l": 1.9005,
-      "n_stations": 109,
+      "price_eur_per_l": 1.921,
+      "n_stations": 51,
       "fuel_used": "E10"
     },
     "FRF12": {
       "name": "Haut-Rhin",
       "country": "FR",
-      "price_eur_per_l": 1.8953,
-      "n_stations": 94,
+      "price_eur_per_l": 1.8985,
+      "n_stations": 98,
+      "fuel_used": "E10"
+    },
+    "FRF33": {
+      "name": "Moselle",
+      "country": "FR",
+      "price_eur_per_l": 1.8986,
+      "n_stations": 107,
       "fuel_used": "E10"
     },
     "FRF31": {
       "name": "Meurthe-et-Moselle",
       "country": "FR",
-      "price_eur_per_l": 1.8942,
-      "n_stations": 66,
+      "price_eur_per_l": 1.894,
+      "n_stations": 67,
       "fuel_used": "E10"
     },
-    "FRD12": {
-      "name": "Manche",
+    "FRB06": {
+      "name": "Loiret",
       "country": "FR",
-      "price_eur_per_l": 1.8755,
-      "n_stations": 84,
+      "price_eur_per_l": 1.8885,
+      "n_stations": 95,
       "fuel_used": "E10"
     },
     "FRM02": {
       "name": "Haute-Corse",
       "country": "FR",
-      "price_eur_per_l": 1.9813,
+      "price_eur_per_l": 1.9862,
       "n_stations": 66,
       "fuel_used": "SP95 (E10 an diesen Stationen nicht gemeldet)"
     },
-    "FRB06": {
-      "name": "Loiret",
+    "FRD12": {
+      "name": "Manche",
       "country": "FR",
-      "price_eur_per_l": 1.8853,
-      "n_stations": 96,
-      "fuel_used": "E10"
-    },
-    "FRD22": {
-      "name": "Seine-Maritime",
-      "country": "FR",
-      "price_eur_per_l": 1.886,
-      "n_stations": 130,
+      "price_eur_per_l": 1.8814,
+      "n_stations": 85,
       "fuel_used": "E10"
     },
     "FRC23": {
       "name": "Haute-Saône",
       "country": "FR",
-      "price_eur_per_l": 1.8873,
-      "n_stations": 40,
+      "price_eur_per_l": 1.8868,
+      "n_stations": 42,
       "fuel_used": "E10"
     },
     "FRF21": {
       "name": "Ardennes",
       "country": "FR",
-      "price_eur_per_l": 1.8942,
-      "n_stations": 33,
-      "fuel_used": "E10"
-    },
-    "FRJ11": {
-      "name": "Aude",
-      "country": "FR",
-      "price_eur_per_l": 1.9369,
-      "n_stations": 68,
+      "price_eur_per_l": 1.8905,
+      "n_stations": 34,
       "fuel_used": "E10"
     },
     "FRH01": {
       "name": "Côtes-d’Armor",
       "country": "FR",
-      "price_eur_per_l": 1.8531,
-      "n_stations": 88,
+      "price_eur_per_l": 1.8617,
+      "n_stations": 87,
+      "fuel_used": "E10"
+    },
+    "FRJ11": {
+      "name": "Aude",
+      "country": "FR",
+      "price_eur_per_l": 1.9469,
+      "n_stations": 70,
       "fuel_used": "E10"
     },
     "FRG04": {
       "name": "Sarthe",
       "country": "FR",
-      "price_eur_per_l": 1.9049,
+      "price_eur_per_l": 1.9151,
       "n_stations": 76,
       "fuel_used": "E10"
     },
     "FRF22": {
       "name": "Aube",
       "country": "FR",
-      "price_eur_per_l": 1.888,
-      "n_stations": 47,
+      "price_eur_per_l": 1.892,
+      "n_stations": 49,
       "fuel_used": "E10"
     },
     "FRG02": {
       "name": "Maine-et-Loire",
       "country": "FR",
-      "price_eur_per_l": 1.8633,
-      "n_stations": 88,
+      "price_eur_per_l": 1.8744,
+      "n_stations": 89,
       "fuel_used": "E10"
     },
     "FRK21": {
       "name": "Ain",
       "country": "FR",
-      "price_eur_per_l": 1.9289,
+      "price_eur_per_l": 1.9342,
       "n_stations": 90,
       "fuel_used": "E10"
     },
     "FRF24": {
       "name": "Haute-Marne",
       "country": "FR",
-      "price_eur_per_l": 1.9085,
-      "n_stations": 37,
+      "price_eur_per_l": 1.9145,
+      "n_stations": 38,
       "fuel_used": "E10"
     },
     "FRG05": {
       "name": "Vendée",
       "country": "FR",
-      "price_eur_per_l": 1.8463,
+      "price_eur_per_l": 1.8557,
       "n_stations": 88,
       "fuel_used": "E10"
     },
     "FRK12": {
       "name": "Cantal",
       "country": "FR",
-      "price_eur_per_l": 1.9397,
+      "price_eur_per_l": 1.9418,
       "n_stations": 27,
       "fuel_used": "E10"
     },
     "FRB05": {
       "name": "Loir-et-Cher",
       "country": "FR",
-      "price_eur_per_l": 1.9133,
-      "n_stations": 49,
+      "price_eur_per_l": 1.9202,
+      "n_stations": 50,
       "fuel_used": "E10"
     },
     "FRL06": {
       "name": "Vaucluse",
       "country": "FR",
-      "price_eur_per_l": 1.9206,
-      "n_stations": 91,
+      "price_eur_per_l": 1.9288,
+      "n_stations": 93,
       "fuel_used": "E10"
     },
     "FRI31": {
       "name": "Charente",
       "country": "FR",
-      "price_eur_per_l": 1.8513,
+      "price_eur_per_l": 1.8596,
       "n_stations": 56,
       "fuel_used": "E10"
     },
     "FRD13": {
       "name": "Orne",
       "country": "FR",
-      "price_eur_per_l": 1.8731,
-      "n_stations": 40,
+      "price_eur_per_l": 1.8827,
+      "n_stations": 39,
       "fuel_used": "E10"
     },
     "FRJ14": {
       "name": "Lozère",
       "country": "FR",
-      "price_eur_per_l": 1.935,
+      "price_eur_per_l": 1.9474,
       "n_stations": 25,
       "fuel_used": "E10"
     },
     "FRI32": {
       "name": "Charente-Maritime",
       "country": "FR",
-      "price_eur_per_l": 1.8632,
+      "price_eur_per_l": 1.8729,
       "n_stations": 95,
       "fuel_used": "E10"
     },
     "FRJ21": {
       "name": "Ariège",
       "country": "FR",
-      "price_eur_per_l": 1.9379,
-      "n_stations": 30,
+      "price_eur_per_l": 1.9479,
+      "n_stations": 31,
       "fuel_used": "E10"
     },
     "FRI14": {
       "name": "Lot-et-Garonne",
       "country": "FR",
-      "price_eur_per_l": 1.8613,
+      "price_eur_per_l": 1.875,
       "n_stations": 63,
       "fuel_used": "E10"
     },
     "FRB03": {
       "name": "Indre",
       "country": "FR",
-      "price_eur_per_l": 1.8916,
+      "price_eur_per_l": 1.8965,
       "n_stations": 37,
       "fuel_used": "E10"
     },
     "FRB02": {
       "name": "Eure-et-Loir",
       "country": "FR",
-      "price_eur_per_l": 1.8971,
-      "n_stations": 68,
+      "price_eur_per_l": 1.9023,
+      "n_stations": 67,
       "fuel_used": "E10"
     },
     "FRB04": {
       "name": "Indre-et-Loire",
       "country": "FR",
-      "price_eur_per_l": 1.8797,
-      "n_stations": 59,
+      "price_eur_per_l": 1.8889,
+      "n_stations": 66,
       "fuel_used": "E10"
     },
     "FRE21": {
       "name": "Aisne",
       "country": "FR",
-      "price_eur_per_l": 1.8954,
-      "n_stations": 69,
+      "price_eur_per_l": 1.9052,
+      "n_stations": 65,
       "fuel_used": "E10"
     },
     "FRH03": {
       "name": "Ille-et-Vilaine",
       "country": "FR",
-      "price_eur_per_l": 1.8572,
-      "n_stations": 114,
+      "price_eur_per_l": 1.8653,
+      "n_stations": 123,
       "fuel_used": "E10"
     },
     "FRC24": {
       "name": "Territoire de Belfort",
       "country": "FR",
-      "price_eur_per_l": 1.8838,
+      "price_eur_per_l": 1.8909,
       "n_stations": 13,
       "fuel_used": "E10"
     },
     "FRJ24": {
       "name": "Gers",
       "country": "FR",
-      "price_eur_per_l": 1.8964,
-      "n_stations": 36,
+      "price_eur_per_l": 1.9035,
+      "n_stations": 34,
       "fuel_used": "E10"
     },
     "ES421": {
@@ -1045,315 +1045,315 @@
     "ITH56": {
       "name": "Ferrara",
       "country": "IT",
-      "price_eur_per_l": 1.9025,
+      "price_eur_per_l": 1.9013,
       "n_stations": 231,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC11": {
       "name": "Torino",
       "country": "IT",
-      "price_eur_per_l": 1.9187,
-      "n_stations": 980,
+      "price_eur_per_l": 1.918,
+      "n_stations": 979,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI18": {
       "name": "Arezzo",
       "country": "IT",
       "price_eur_per_l": 1.9419,
-      "n_stations": 244,
+      "n_stations": 243,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC49": {
       "name": "Lodi",
       "country": "IT",
-      "price_eur_per_l": 1.9077,
+      "price_eur_per_l": 1.9073,
       "n_stations": 110,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC33": {
       "name": "Genova",
       "country": "IT",
-      "price_eur_per_l": 1.9277,
-      "n_stations": 340,
+      "price_eur_per_l": 1.9274,
+      "n_stations": 341,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI14": {
       "name": "Firenze",
       "country": "IT",
-      "price_eur_per_l": 1.94,
+      "price_eur_per_l": 1.9398,
       "n_stations": 469,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI19": {
       "name": "Siena",
       "country": "IT",
-      "price_eur_per_l": 1.9505,
+      "price_eur_per_l": 1.9511,
       "n_stations": 208,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH51": {
       "name": "Piacenza",
       "country": "IT",
-      "price_eur_per_l": 1.9272,
-      "n_stations": 210,
+      "price_eur_per_l": 1.9284,
+      "n_stations": 211,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI43": {
       "name": "Roma",
       "country": "IT",
-      "price_eur_per_l": 1.9262,
-      "n_stations": 2066,
+      "price_eur_per_l": 1.9242,
+      "n_stations": 2062,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC4C": {
       "name": "Milano",
       "country": "IT",
-      "price_eur_per_l": 1.9139,
-      "n_stations": 1015,
+      "price_eur_per_l": 1.9148,
+      "n_stations": 1013,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF47": {
       "name": "Bari",
       "country": "IT",
-      "price_eur_per_l": 1.9298,
+      "price_eur_per_l": 1.9281,
       "n_stations": 599,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC12": {
       "name": "Vercelli",
       "country": "IT",
-      "price_eur_per_l": 1.9086,
+      "price_eur_per_l": 1.9065,
       "n_stations": 122,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF33": {
       "name": "Napoli",
       "country": "IT",
-      "price_eur_per_l": 1.893,
+      "price_eur_per_l": 1.8911,
       "n_stations": 1279,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF48": {
       "name": "Barletta-Andria-Trani",
       "country": "IT",
-      "price_eur_per_l": 1.9139,
+      "price_eur_per_l": 1.916,
       "n_stations": 166,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF11": {
       "name": "L’Aquila",
       "country": "IT",
-      "price_eur_per_l": 1.932,
+      "price_eur_per_l": 1.9303,
       "n_stations": 237,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF34": {
       "name": "Avellino",
       "country": "IT",
-      "price_eur_per_l": 1.9242,
+      "price_eur_per_l": 1.9221,
       "n_stations": 340,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF61": {
       "name": "Cosenza",
       "country": "IT",
-      "price_eur_per_l": 1.9404,
-      "n_stations": 438,
+      "price_eur_per_l": 1.9393,
+      "n_stations": 439,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF63": {
       "name": "Catanzaro",
       "country": "IT",
-      "price_eur_per_l": 1.937,
+      "price_eur_per_l": 1.9359,
       "n_stations": 242,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC47": {
       "name": "Brescia",
       "country": "IT",
-      "price_eur_per_l": 1.9216,
-      "n_stations": 794,
+      "price_eur_per_l": 1.9194,
+      "n_stations": 795,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC18": {
       "name": "Alessandria",
       "country": "IT",
-      "price_eur_per_l": 1.9134,
+      "price_eur_per_l": 1.9126,
       "n_stations": 310,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH55": {
       "name": "Bologna",
       "country": "IT",
-      "price_eur_per_l": 1.9139,
-      "n_stations": 510,
+      "price_eur_per_l": 1.9136,
+      "n_stations": 512,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI32": {
       "name": "Ancona",
       "country": "IT",
-      "price_eur_per_l": 1.9302,
+      "price_eur_per_l": 1.9291,
       "n_stations": 332,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC32": {
       "name": "Savona",
       "country": "IT",
-      "price_eur_per_l": 1.9308,
+      "price_eur_per_l": 1.9282,
       "n_stations": 179,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH54": {
       "name": "Modena",
       "country": "IT",
-      "price_eur_per_l": 1.9113,
-      "n_stations": 411,
+      "price_eur_per_l": 1.911,
+      "n_stations": 408,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI13": {
       "name": "Pistoia",
       "country": "IT",
-      "price_eur_per_l": 1.9347,
+      "price_eur_per_l": 1.937,
       "n_stations": 180,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC48": {
       "name": "Pavia",
       "country": "IT",
-      "price_eur_per_l": 1.9126,
+      "price_eur_per_l": 1.9113,
       "n_stations": 293,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH31": {
       "name": "Verona",
       "country": "IT",
-      "price_eur_per_l": 1.9153,
-      "n_stations": 501,
+      "price_eur_per_l": 1.9154,
+      "n_stations": 499,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH52": {
       "name": "Parma",
       "country": "IT",
-      "price_eur_per_l": 1.9368,
-      "n_stations": 279,
+      "price_eur_per_l": 1.9358,
+      "n_stations": 277,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI17": {
       "name": "Pisa",
       "country": "IT",
-      "price_eur_per_l": 1.9355,
+      "price_eur_per_l": 1.9354,
       "n_stations": 312,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH20": {
       "name": "Trento",
       "country": "IT",
-      "price_eur_per_l": 1.9097,
+      "price_eur_per_l": 1.9092,
       "n_stations": 315,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH37": {
       "name": "Rovigo",
       "country": "IT",
-      "price_eur_per_l": 1.8779,
+      "price_eur_per_l": 1.8768,
       "n_stations": 186,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF65": {
       "name": "Reggio di Calabria",
       "country": "IT",
-      "price_eur_per_l": 1.9315,
-      "n_stations": 310,
+      "price_eur_per_l": 1.9295,
+      "n_stations": 308,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH58": {
       "name": "Forlì-Cesena",
       "country": "IT",
-      "price_eur_per_l": 1.9108,
+      "price_eur_per_l": 1.9085,
       "n_stations": 249,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH35": {
       "name": "Venezia",
       "country": "IT",
-      "price_eur_per_l": 1.9043,
-      "n_stations": 391,
+      "price_eur_per_l": 1.9022,
+      "n_stations": 389,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH33": {
       "name": "Belluno",
       "country": "IT",
-      "price_eur_per_l": 1.9005,
+      "price_eur_per_l": 1.8995,
       "n_stations": 151,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI16": {
       "name": "Livorno",
       "country": "IT",
-      "price_eur_per_l": 1.9542,
-      "n_stations": 232,
+      "price_eur_per_l": 1.9538,
+      "n_stations": 231,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC4D": {
       "name": "Monza e della Brianza",
       "country": "IT",
-      "price_eur_per_l": 1.9001,
-      "n_stations": 309,
+      "price_eur_per_l": 1.8995,
+      "n_stations": 308,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF64": {
       "name": "Vibo Valentia",
       "country": "IT",
-      "price_eur_per_l": 1.9369,
+      "price_eur_per_l": 1.9358,
       "n_stations": 92,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF31": {
       "name": "Caserta",
       "country": "IT",
-      "price_eur_per_l": 1.907,
-      "n_stations": 607,
+      "price_eur_per_l": 1.9047,
+      "n_stations": 605,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI31": {
       "name": "Pesaro e Urbino",
       "country": "IT",
-      "price_eur_per_l": 1.9307,
+      "price_eur_per_l": 1.9298,
       "n_stations": 239,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH59": {
       "name": "Rimini",
       "country": "IT",
-      "price_eur_per_l": 1.9319,
-      "n_stations": 199,
+      "price_eur_per_l": 1.9301,
+      "n_stations": 197,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF12": {
       "name": "Teramo",
       "country": "IT",
-      "price_eur_per_l": 1.9338,
+      "price_eur_per_l": 1.9348,
       "n_stations": 233,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI45": {
       "name": "Frosinone",
       "country": "IT",
-      "price_eur_per_l": 1.9233,
+      "price_eur_per_l": 1.9204,
       "n_stations": 384,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF14": {
       "name": "Chieti",
       "country": "IT",
-      "price_eur_per_l": 1.9274,
+      "price_eur_per_l": 1.9271,
       "n_stations": 298,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI35": {
       "name": "Fermo",
       "country": "IT",
-      "price_eur_per_l": 1.9207,
+      "price_eur_per_l": 1.9162,
       "n_stations": 140,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
@@ -1367,28 +1367,28 @@
     "ITG13": {
       "name": "Messina",
       "country": "IT",
-      "price_eur_per_l": 1.9536,
+      "price_eur_per_l": 1.9532,
       "n_stations": 374,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI12": {
       "name": "Lucca",
       "country": "IT",
-      "price_eur_per_l": 1.929,
+      "price_eur_per_l": 1.9278,
       "n_stations": 291,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC20": {
       "name": "Valle d’Aosta/Vallée d’Aoste",
       "country": "IT",
-      "price_eur_per_l": 1.9304,
-      "n_stations": 111,
+      "price_eur_per_l": 1.9273,
+      "n_stations": 109,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH32": {
       "name": "Vicenza",
       "country": "IT",
-      "price_eur_per_l": 1.9124,
+      "price_eur_per_l": 1.9114,
       "n_stations": 488,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
@@ -1402,28 +1402,28 @@
     "ITG17": {
       "name": "Catania",
       "country": "IT",
-      "price_eur_per_l": 1.9225,
+      "price_eur_per_l": 1.9208,
       "n_stations": 680,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI22": {
       "name": "Terni",
       "country": "IT",
-      "price_eur_per_l": 1.9211,
-      "n_stations": 181,
+      "price_eur_per_l": 1.9183,
+      "n_stations": 179,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH36": {
       "name": "Padova",
       "country": "IT",
-      "price_eur_per_l": 1.892,
-      "n_stations": 491,
+      "price_eur_per_l": 1.8899,
+      "n_stations": 489,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH34": {
       "name": "Treviso",
       "country": "IT",
-      "price_eur_per_l": 1.8958,
+      "price_eur_per_l": 1.8955,
       "n_stations": 483,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
@@ -1437,232 +1437,232 @@
     "ITH57": {
       "name": "Ravenna",
       "country": "IT",
-      "price_eur_per_l": 1.9056,
+      "price_eur_per_l": 1.906,
       "n_stations": 237,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH42": {
       "name": "Udine",
       "country": "IT",
-      "price_eur_per_l": 1.9174,
+      "price_eur_per_l": 1.917,
       "n_stations": 368,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITG2D": {
       "name": "Sassari",
       "country": "IT",
-      "price_eur_per_l": 1.9364,
+      "price_eur_per_l": 1.9369,
       "n_stations": 309,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITG2G": {
       "name": "Oristano",
       "country": "IT",
-      "price_eur_per_l": 1.9303,
+      "price_eur_per_l": 1.9301,
       "n_stations": 116,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI44": {
       "name": "Latina",
       "country": "IT",
-      "price_eur_per_l": 1.9444,
-      "n_stations": 420,
+      "price_eur_per_l": 1.9435,
+      "n_stations": 422,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI41": {
       "name": "Viterbo",
       "country": "IT",
-      "price_eur_per_l": 1.9309,
+      "price_eur_per_l": 1.9295,
       "n_stations": 260,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITG2E": {
       "name": "Nuoro",
       "country": "IT",
-      "price_eur_per_l": 1.9488,
+      "price_eur_per_l": 1.9476,
       "n_stations": 156,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF32": {
       "name": "Benevento",
       "country": "IT",
-      "price_eur_per_l": 1.919,
+      "price_eur_per_l": 1.9177,
       "n_stations": 240,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC13": {
       "name": "Biella",
       "country": "IT",
-      "price_eur_per_l": 1.8991,
+      "price_eur_per_l": 1.8988,
       "n_stations": 102,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC41": {
       "name": "Varese",
       "country": "IT",
-      "price_eur_per_l": 1.911,
-      "n_stations": 368,
+      "price_eur_per_l": 1.9104,
+      "n_stations": 370,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI21": {
       "name": "Perugia",
       "country": "IT",
-      "price_eur_per_l": 1.9287,
+      "price_eur_per_l": 1.9272,
       "n_stations": 493,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF51": {
       "name": "Potenza",
       "country": "IT",
-      "price_eur_per_l": 1.9444,
+      "price_eur_per_l": 1.9432,
       "n_stations": 257,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC4B": {
       "name": "Mantova",
       "country": "IT",
-      "price_eur_per_l": 1.912,
+      "price_eur_per_l": 1.9122,
       "n_stations": 285,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH41": {
       "name": "Pordenone",
       "country": "IT",
-      "price_eur_per_l": 1.9114,
+      "price_eur_per_l": 1.9105,
       "n_stations": 188,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITG19": {
       "name": "Siracusa",
       "country": "IT",
-      "price_eur_per_l": 1.945,
+      "price_eur_per_l": 1.9433,
       "n_stations": 279,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF35": {
       "name": "Salerno",
       "country": "IT",
-      "price_eur_per_l": 1.9194,
+      "price_eur_per_l": 1.9181,
       "n_stations": 674,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF22": {
       "name": "Campobasso",
       "country": "IT",
-      "price_eur_per_l": 1.9346,
-      "n_stations": 161,
+      "price_eur_per_l": 1.9357,
+      "n_stations": 162,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF46": {
       "name": "Foggia",
       "country": "IT",
-      "price_eur_per_l": 1.937,
+      "price_eur_per_l": 1.9353,
       "n_stations": 348,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH10": {
       "name": "Bolzano-Bozen",
       "country": "IT",
-      "price_eur_per_l": 1.9262,
+      "price_eur_per_l": 1.9261,
       "n_stations": 253,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC46": {
       "name": "Bergamo",
       "country": "IT",
-      "price_eur_per_l": 1.9105,
+      "price_eur_per_l": 1.9109,
       "n_stations": 503,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITG15": {
       "name": "Caltanissetta",
       "country": "IT",
-      "price_eur_per_l": 1.9275,
+      "price_eur_per_l": 1.9257,
       "n_stations": 158,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC16": {
       "name": "Cuneo",
       "country": "IT",
-      "price_eur_per_l": 1.9227,
-      "n_stations": 435,
+      "price_eur_per_l": 1.9224,
+      "n_stations": 436,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF45": {
       "name": "Lecce",
       "country": "IT",
-      "price_eur_per_l": 1.9415,
+      "price_eur_per_l": 1.9391,
       "n_stations": 643,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF62": {
       "name": "Crotone",
       "country": "IT",
-      "price_eur_per_l": 1.9627,
+      "price_eur_per_l": 1.9565,
       "n_stations": 85,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF13": {
       "name": "Pescara",
       "country": "IT",
-      "price_eur_per_l": 1.9163,
+      "price_eur_per_l": 1.9165,
       "n_stations": 196,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI11": {
       "name": "Massa-Carrara",
       "country": "IT",
-      "price_eur_per_l": 1.9408,
+      "price_eur_per_l": 1.9409,
       "n_stations": 120,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITG18": {
       "name": "Ragusa",
       "country": "IT",
-      "price_eur_per_l": 1.9257,
+      "price_eur_per_l": 1.9241,
       "n_stations": 272,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF44": {
       "name": "Brindisi",
       "country": "IT",
-      "price_eur_per_l": 1.9369,
+      "price_eur_per_l": 1.9354,
       "n_stations": 275,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITG2F": {
       "name": "Cagliari",
       "country": "IT",
-      "price_eur_per_l": 1.9357,
+      "price_eur_per_l": 1.9376,
       "n_stations": 219,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC31": {
       "name": "Imperia",
       "country": "IT",
-      "price_eur_per_l": 1.9273,
-      "n_stations": 115,
+      "price_eur_per_l": 1.923,
+      "n_stations": 113,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITG2H": {
       "name": "Sud Sardegna",
       "country": "IT",
-      "price_eur_per_l": 1.924,
+      "price_eur_per_l": 1.9227,
       "n_stations": 232,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITH53": {
       "name": "Reggio nell’Emilia",
       "country": "IT",
-      "price_eur_per_l": 1.9064,
-      "n_stations": 282,
+      "price_eur_per_l": 1.9056,
+      "n_stations": 283,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI33": {
       "name": "Macerata",
       "country": "IT",
-      "price_eur_per_l": 1.9189,
-      "n_stations": 241,
+      "price_eur_per_l": 1.9196,
+      "n_stations": 237,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI42": {
@@ -1675,77 +1675,77 @@
     "ITG12": {
       "name": "Palermo",
       "country": "IT",
-      "price_eur_per_l": 1.9498,
-      "n_stations": 670,
+      "price_eur_per_l": 1.9472,
+      "n_stations": 669,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC15": {
       "name": "Novara",
       "country": "IT",
-      "price_eur_per_l": 1.9223,
+      "price_eur_per_l": 1.921,
       "n_stations": 208,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF43": {
       "name": "Taranto",
       "country": "IT",
-      "price_eur_per_l": 1.9473,
+      "price_eur_per_l": 1.9454,
       "n_stations": 297,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC42": {
       "name": "Como",
       "country": "IT",
-      "price_eur_per_l": 1.8974,
+      "price_eur_per_l": 1.8976,
       "n_stations": 186,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI1A": {
       "name": "Grosseto",
       "country": "IT",
-      "price_eur_per_l": 1.9401,
+      "price_eur_per_l": 1.9388,
       "n_stations": 215,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC43": {
       "name": "Lecco",
       "country": "IT",
-      "price_eur_per_l": 1.9002,
+      "price_eur_per_l": 1.9004,
       "n_stations": 143,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC44": {
       "name": "Sondrio",
       "country": "IT",
-      "price_eur_per_l": 1.7942,
+      "price_eur_per_l": 1.7943,
       "n_stations": 100,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC4A": {
       "name": "Cremona",
       "country": "IT",
-      "price_eur_per_l": 1.9101,
+      "price_eur_per_l": 1.9098,
       "n_stations": 222,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITC14": {
       "name": "Verbano-Cusio-Ossola",
       "country": "IT",
-      "price_eur_per_l": 1.9296,
+      "price_eur_per_l": 1.9283,
       "n_stations": 85,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI15": {
       "name": "Prato",
       "country": "IT",
-      "price_eur_per_l": 1.9599,
+      "price_eur_per_l": 1.9587,
       "n_stations": 113,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITF21": {
       "name": "Isernia",
       "country": "IT",
-      "price_eur_per_l": 1.9285,
+      "price_eur_per_l": 1.9278,
       "n_stations": 72,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
@@ -1759,28 +1759,28 @@
     "ITG16": {
       "name": "Enna",
       "country": "IT",
-      "price_eur_per_l": 1.9116,
+      "price_eur_per_l": 1.9098,
       "n_stations": 100,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITI34": {
       "name": "Ascoli Piceno",
       "country": "IT",
-      "price_eur_per_l": 1.9319,
+      "price_eur_per_l": 1.9317,
       "n_stations": 137,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITG14": {
       "name": "Agrigento",
       "country": "IT",
-      "price_eur_per_l": 1.9713,
+      "price_eur_per_l": 1.9683,
       "n_stations": 193,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
     "ITG11": {
       "name": "Trapani",
       "country": "IT",
-      "price_eur_per_l": 1.9481,
+      "price_eur_per_l": 1.9462,
       "n_stations": 342,
       "fuel_used": "Benzina (Super 95, meist E5 - kein separates E10-Label in Italien)"
     },
